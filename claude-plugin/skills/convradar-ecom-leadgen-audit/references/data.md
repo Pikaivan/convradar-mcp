@@ -1,6 +1,6 @@
 # Data from ConvRadar
 
-All calls read-only. `cr_get_account_info` and `cr_describe_data` are free. Window: the 90 days ending `data_complete_to`; pass `date_from`, `date_to` every time.
+All calls read-only. Window: the 90 days ending `data_complete_to`; pass `date_from`, `date_to` every time.
 
 ## Rules for reading any number
 

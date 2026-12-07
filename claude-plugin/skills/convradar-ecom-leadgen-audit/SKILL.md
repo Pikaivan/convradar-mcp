@@ -7,11 +7,11 @@ description: Use when a user asks for a full conversion or CRO audit of an ecomm
 
 Scope: ecommerce stores and service businesses whose site generates leads. Do not use this skill for SaaS or other software products, even if a demo, trial, contact or quote form is their main measured conversion. A separate SaaS audit skill covers that business model. Goal: one HTML report a business owner can act on the same week. It says what the site converts, where visitors are lost and why, what that costs, what to fix first, and what is fine and should be left alone.
 
-Before the first call, read `references/data.md` and `references/resume.md`. After the free `cr_get_account_info` identifies the business model, read `references/leadgen.md` or `references/ecom.md`, plus `references/pages.md` and `references/writing.md`. Build the file from the HTML template in `assets/report-template.md`.
+Before the first call, read `references/data.md` and `references/resume.md`. After `cr_get_account_info` identifies the business model, read `references/leadgen.md` or `references/ecom.md`, plus `references/pages.md` and `references/writing.md`. Build the file from the HTML template in `assets/report-template.md`.
 
 ## 0. Which audit
 
-Call `cr_get_account_info` (free). Use `business_model`:
+Call `cr_get_account_info`. Use `business_model`:
 - First check whether the business sells software or a SaaS subscription. If so, stop this skill even when `business_model` says `lead_generation` or the site has a demo form. Use the separate SaaS audit skill when available; otherwise explain that this audit does not cover SaaS.
 - `lead_generation`, or a site whose conversion is a form, a booking request, a call or a quote: follow `references/leadgen.md`.
 - `ecommerce`: follow `references/ecom.md`.
