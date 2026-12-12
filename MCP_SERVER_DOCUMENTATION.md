@@ -44,7 +44,7 @@ ConvRadar is a hosted MCP server that connects to a user's Google Analytics 4 pr
 - **Data source:** GA4 Data API (read-only, synced nightly by a background worker)
 - **Page speed:** Google PageSpeed Insights (Lighthouse lab data; CrUX field data when available)
 - **Visual proof:** anti-bot screenshot capture via a remote scraping browser, plus a vision-model page review
-- **Billing:** Free during open beta (subscription gate bypassed, no card). Post-beta: Stripe, $9.99/month flat with a 7-day trial.
+- **Billing:** Free plan with 15 tool calls per 7 days, no card. Basic $4.30, Pro $18.70 and Agent $43.20 a month through Stripe (https://convradar.com/pricing).
 - **Auth:** OAuth 2.1 with PKCE (RS256 JWTs), legacy Supabase HS256 fallback, path-embedded connector tokens
 
 **Middleware chain (order matters):**

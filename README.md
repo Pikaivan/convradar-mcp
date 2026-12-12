@@ -7,7 +7,7 @@
 Hosted MCP server that turns your **Google Analytics 4** property into a conversation. Ask "where's my biggest funnel drop?" or "did mobile conversion drop last week?" in Claude, ChatGPT, Cursor or Cline — ConvRadar pulls the right slice, runs the diagnostic, and answers with numbers and a recommended action.
 
 - 🌐 **Website:** https://convradar.com
-- 💬 **Chat with your GA4 in the browser:** https://convradar.com/chat (email sign-in, free during the beta)
+- 💬 **Chat with your GA4 in the browser:** https://convradar.com/chat (email sign-in, works on the Free plan)
 - 🔌 **MCP endpoint:** `https://mcp.convradar.com/mcp`
 - 📧 **Contact:** https://convradar.com
 
@@ -48,7 +48,7 @@ If a property has no e-commerce tracking, ConvRadar won't hand you a misleading 
 
 ## Try without installing
 
-Sign in at **https://convradar.com/chat** with an email link or Google, connect GA4 and ask the same questions in the browser. Free during the open beta, no card. Page Scan, Page Speed and Benchmarks below need no login at all.
+Sign in at **https://convradar.com/chat** with an email link or Google, connect GA4 and ask the same questions in the browser. The Free plan needs no card. Page Scan, Page Speed and Benchmarks below need no login at all.
 
 ## Free tools on convradar.com
 
@@ -171,9 +171,15 @@ The OAuth flow only requests read-only GA4 access — ConvRadar can never modify
 
 ## Pricing
 
-**Free right now — ConvRadar is in open beta.** No card, no trial countdown. Connect GA4 and use every tool. Each account has 1,000 tool calls a day, and every tool result reports how many are left.
+**Free:** 15 tool calls per 7 days from sign-up, 1 GA4 property, 90 days of history, no card.
 
-When the beta ends it becomes **$9.99 / month flat** (7-day free trial, cancel anytime). Beta users get advance notice before that kicks in.
+**Basic, $4.30 a month:** no weekly limit, 3 GA4 properties, 180 days of history, CSV exports.
+
+**Pro, $18.70 a month:** a human-reviewed conversion audit every month, 2 Voice of Customer runs, 10 GA4 properties, 270 days of history.
+
+**Agent, $43.20 a month:** everything in Pro, plus a Telegram agent that checks your GA4 every day and writes first when conversions stop.
+
+Cancel any time. Current plans: https://convradar.com/pricing
 
 ## Stack
 
