@@ -8,7 +8,7 @@ authentication happens in the browser on first use.
 
 - **Node.js 18+** — provides `npx`, which launches the `mcp-remote` bridge. Verify with `node --version`.
 - A **Google Analytics 4** property you have access to.
-- A **ConvRadar account** — free during the open beta (no card). It's created automatically
+- A **ConvRadar account**: the Free plan needs no card (paid plans on https://convradar.com/pricing). It's created automatically
   when you sign in with Google during the OAuth step below.
 
 ## Step 1 — Add the server to Cline

@@ -655,7 +655,7 @@ Wait `retry_after_s`, then poll `cr_get_heuristic_check(request_id)` every ~15s 
 
 ## 10. Tools — User-State Writes (Gated)
 
-These tools are gated behind `MCP_ENABLE_WRITE_TOOLS=true` (default: off). They modify user state (hypotheses, change journal, verifications) — never the GA4 property itself. **Currently enabled in production** during the open beta, so connected clients see the full 35-tool surface. `cr_list_changes` is documented here with the diary tools but is read-only and always on.
+These tools are gated behind `MCP_ENABLE_WRITE_TOOLS=true` (default: off). They modify user state (hypotheses, change journal, verifications) — never the GA4 property itself. **Currently enabled in production**, so connected clients see the full 35-tool surface. `cr_list_changes` is documented here with the diary tools but is read-only and always on.
 
 ### `cr_record_verification`
 
