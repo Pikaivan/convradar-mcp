@@ -6,7 +6,7 @@
 First phone screen checklist, for each screenshot set: the main action is a filled, high-contrast button (not text over a video or an outline); an action stays reachable when the header scrolls away (sticky bar or header); the whole card or banner is tappable where it looks tappable; nothing covers the action (cookie banner, chat bubble, pop-up); proof is named (a person, a company, an outlet) rather than anonymous stars or one-word quotes; on a form, the send button is visible without scrolling and the number of fields matches what the page promised.
 
 ## HTML for everything else
-Read the HTML with `cr_capture_via_web_fetch`, giving the page and its capture set: `CS-homepage`, `CS-landing-page`, `CS-pdp-mobile`, `CS-cart` or `CS-checkout-flow`. HTML shows text, links, forms and scripts in page order; it does not show what fits on a phone screen, so give positions as order and share of page length ("the first button sits after 1,200 words"), never as screens you did not see.
+Read the HTML of each page. When the chat cannot read it, use `cr_capture_via_web_fetch`, giving the page and its capture set: `CS-homepage`, `CS-landing-page`, `CS-pdp-mobile`, `CS-cart` or `CS-checkout-flow`. HTML shows text, links, forms and scripts in page order; it does not show what fits on a phone screen, so give positions as order and share of page length ("the first button sits after 1,200 words"), never as screens you did not see.
 
 ## On every page you read
 - First action: the first button or form in page order, its text, and what it opens (another page, a pop-up, an external app).
