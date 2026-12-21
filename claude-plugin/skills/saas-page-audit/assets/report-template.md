@@ -194,7 +194,7 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
 <div class="wrap">
 
 <header class="masthead">
-  <p class="kicker">Conversion audit &middot; {{HOST_AND_PATH}}</p>
+  <p class="kicker">Conversion audit · {{HOST_AND_PATH}}</p>
   <h1>{{AT MOST 10 WORDS: observed friction; name the largest funnel loss only when joined cohort counts show it}}</h1>
   <p class="dek">{{FIXES RESULT: give quantified uplift only from joined counts for the same page variant. Otherwise name the expected mechanism and the rate to measure; do not invent its current value.}}</p>
   <p class="byline"><span>{{DATE}}</span></p>
@@ -276,8 +276,8 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
             <div class="card">
               <span class="pin" style="top:-10px;right:-10px">2</span>
               <p class="name">{{plan}}</p><p class="for">{{who it is for}}</p>
-              <p class="price">{{$N}} <small>/mo</small></p><p class="term">{{term line}}</p>
-              <ul><li class="open">{{spec line}} &#9662;<span class="ex">{{explanation that opens on click}}</span></li></ul>
+              <p class="price">{{price}} <small>/mo</small></p><p class="term">{{term line}}</p>
+              <ul><li class="open">{{spec line}} ▾<span class="ex">{{explanation that opens on click}}</span></li></ul>
               <p class="no">Not included: {{paid extras with prices}}</p>
               <a class="btn">{{button}}</a><p class="fine">{{billing line}}</p>
             </div>
@@ -296,14 +296,14 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
     <h3>{{Next step}}, now and proposed</h3>
     <div class="ba">
       <div class="mk"><p class="lab bad">Now</p><div class="site"><div class="browser"><i></i><i></i><i></i><span>{{url}}</span></div><div class="body">
-        <div class="row"><span>{{line}}</span><span>{{$}}</span></div>
-        <div class="row"><span class="bad">{{surprise line}}</span><span class="bad">{{$}}</span></div>
-        <div class="row tot"><span>{{total}}</span><span>{{$}}</span></div>
+        <div class="row"><span>{{line}}</span><span>{{amount}}</span></div>
+        <div class="row"><span class="bad">{{surprise line}}</span><span class="bad">{{amount}}</span></div>
+        <div class="row tot"><span>{{total}}</span><span>{{amount}}</span></div>
       </div></div></div>
       <div class="mk"><p class="lab good">Proposed</p><div class="site"><div class="browser"><i></i><i></i><i></i><span>{{url}}</span></div><div class="body">
         <span class="pin" style="top:10px;right:10px">3</span>
-        <div class="row"><span>{{line}}</span><span>{{$}}</span></div>
-        <div class="row tot"><span>{{total}}</span><span>{{$}}</span></div>
+        <div class="row"><span>{{line}}</span><span>{{amount}}</span></div>
+        <div class="row tot"><span>{{total}}</span><span>{{amount}}</span></div>
       </div></div></div>
     </div>
   </div>
@@ -319,7 +319,7 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
       <tbody>
         <tr><td>{{next step}}</td><td class="num">{{n}}</td><td class="num"><b>~{{n}}</b></td></tr>
         <tr><td>{{conversions}}</td><td class="num">{{n}}</td><td class="num"><b>~{{n}}</b></td></tr>
-        <tr><td>First-year value of extra {{conversions}}</td><td class="num">&nbsp;</td><td class="num"><b>~{{$}}</b></td></tr>
+        <tr><td>First-year value of extra {{conversions}}</td><td class="num"></td><td class="num"><b>~{{amount}}</b></td></tr>
       </tbody>
     </table></div>
     <p class="note">{{Assumption: which measured cohort rate moves, from what to what, why. A/B feasibility. Before/after: weeks, metric, observed current value if available. Never assign paid value to a free trial.}}</p>
@@ -328,7 +328,7 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
 
 <footer>
   <div class="foot">
-    <div>{{Sources and dates. $X and "to confirm" values listed here.}}</div>
+    <div>{{Sources and dates. "to confirm" values listed here.}}</div>
   </div>
 </footer>
 

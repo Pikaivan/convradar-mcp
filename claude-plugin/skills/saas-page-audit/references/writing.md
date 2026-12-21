@@ -34,7 +34,7 @@ The report is a working document for the person who will change the page. Every 
 
 - Rebuild the real block in HTML in the site's own colours and fonts, with its real headings and prices, then apply the fixes. Keep every existing line of the block unless a numbered fix removes it. A generic wireframe is not a mockup.
 - Pins carry the fix number. Every fix with a visible change has a pin somewhere.
-- Copy in mockups is final copy, written from the page's own facts. Unknown values: `$X`, `to confirm`.
+- Copy in mockups is final copy, written from the page's own facts. Unknown values: `to confirm`.
 - "Now" beside "Proposed" only for the next step (checkout, form), where the difference is the point.
 
 ## Final pass
@@ -42,7 +42,7 @@ The report is a working document for the person who will change the page. Every 
 1. Delete the first sentence of each paragraph and reread; if it still works, leave it deleted.
 2. Every problem row has a quote, a price, a count or a position.
 3. Every fix number in the table has a pin or a mockup, and every pin has a fix.
-4. Every `$X` and `to confirm` is listed in the footer.
+4. Every `to confirm` value is listed in the footer.
 5. No em dashes: search the file for "—".
 6. The H1 is one sentence without a number; the title is `<Page name> Page Audit`.
 7. No byline, no signature, no "prepared by", no company or product brand anywhere in the report. The masthead carries only the date; the footer carries only sources, dates and the values to confirm.

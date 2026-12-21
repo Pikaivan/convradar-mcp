@@ -16,16 +16,16 @@ Read `references/site.md` before step 4.
 - A tag is live and working only after `cr_check_tag` saw its event. Before that say "published" or "created", never "working".
 - One ConvRadar version can wait for Publish at a time; a new draft is refused while one waits.
 - Limits come from the answers: `drafts.used` of `drafts.limit` on each draft (3 a day on Free, 20 on paid plans); 10 creates per account in 24 hours; up to 8 rows per draft and 500 characters per request. On Free every connector call counts toward the weekly limit. On status `weekly_limit` or `rate_limited`, stop and give the tracking page (`edit_access.page`), where Publish and Roll back still work by click. On `daily_limit`, no new draft until the answer's window resets: publish and check what was created.
-- `ga4_rows` (key events, thank-you page rules, form interactions) change GA4 only when the user clicks Apply at `apply_url`. Never say they are applied.
-- Any answer with status `not_in_grant`: the container is under another Google account. Give its `allow_url` and stop.
-- When a Tag Manager tool is not in your tool list (ChatGPT before OpenAI's review of it), give `edit_access.page`: the same step is a click there.
+- `ga4_rows` (key events, thank-you page rules, form interactions) change GA4 only when the user clicks Apply on the page the answer links to. Never say they are applied.
+- Any answer with status `not_in_grant`: the container is under another Google account. Give the answer's allow-edits link and stop.
+- When a Tag Manager tool is not in your tool list, give `edit_access.page`: the same step is a click there.
 
 ## 1. Account and access
 
 Call `cr_get_account_info`.
 - `ga4_access` present with a `status` other than `active`: GA4 reading is off. Say so with the date, give the reconnect link from the answer and stop.
-- `gtm_on_site` is `no`: the home page loads no Tag Manager container. ConvRadar can add no tags until the developer installs one. Run steps 2 to 4 as a report and give the GA4 settings rows; skip the tags.
-- `edit_access.tag_manager` is not `on`: give `allow_url` and wait until the user says they allowed edits.
+- `gtm_on_site` is `no`: the home page loads no Tag Manager container. ConvRadar can add no tags until the site's developer adds one. Run steps 2 to 4 as a report and give the GA4 settings rows; skip the tags.
+- `edit_access.tag_manager` is not `on`: give the answer's allow-edits link and wait until the user says they allowed edits.
 - `waiting_publish` has a version: name its version and events and ask whether to publish or discard it. On the user's word call `cr_publish_tag` or `cr_rollback_tag` with its `fix_id`, then step 7 for a published one.
 
 ## 2. What runs now
@@ -36,12 +36,12 @@ Call `cr_get_account_info`.
 ## 3. The plan
 
 Call `cr_get_tracking_plan`.
-- Not in your tools, or `not_in_plan` (Free): give `plans_url` once, then use the site walk in step 4 as the only list.
+- Not in your tools, or `not_in_plan` (Free): give the answer's plans link once, then use the site walk in step 4 as the only list.
 - `none`: `next_tool` is `cr_build_tracking_plan`. Build only when the user agrees: it spends a build and takes about 10 minutes. Do step 4 meanwhile and read the plan when it is ready.
 - Keep P1 and P2 rows whose `today` starts with `missing` or `partial`; give the count of P3 rows only.
   - `Tag Manager tag` and `Tag Manager listener`: candidates for step 5.
-  - `GA4 Admin key event` and `GA4 Admin rule`: the user applies them on the tracking page (`fix_url`).
-  - `site developer` and `by hand (GTM or GA4 Admin)`: list with `fix_url`, where the developer export is.
+  - `GA4 Admin key event` and `GA4 Admin rule`: the user applies them on the tracking page (the row's fix link).
+  - `site developer` and `by hand (GTM or GA4 Admin)`: list with the row's fix link, which holds the developer's list.
 
 ## 4. The site
 
@@ -60,17 +60,17 @@ Order: P1 rows, then the gaps the plan missed, then P2 rows. Call `cr_draft_tag`
 
 1. On the user's word, `cr_create_tag` with the draft's `request_id`. The version is not live.
 2. Name its events and ask whether to publish it now. On a yes, `cr_publish_tag` with its `fix_id`.
-   - `publish_role`: the Google account that allowed edits cannot publish here. Give `version_url`; someone with Publish permission publishes it.
+   - `publish_role`: the Google account that allowed edits cannot publish here. Give the answer's version link; someone with Publish permission publishes it.
    - `conflict`: another version went live or was created since. Give the answer's text; nothing went live.
    - `temporarily_unavailable`: do not call again. The tracking page shows within a minute whether it went live.
-   - `needs_auth`: give `allow_url`.
+   - `needs_auth`: give the answer's allow-edits link.
 
 ## 7. Check in GA4
 
-Ask the user to do each action on the site once (click the button, send the form), then call `cr_check_tag` with the `fix_id`. Report each event as seen N times, or not seen with the visits in that window. Not seen with visits: a consent banner sends events only from visitors who accept, so ask the user to accept it and try again. If the user says the site broke or an event is wrong, offer `cr_rollback_tag` with that `fix_id`; on a yes, call it. Then the next group from step 5.
+Ask the user to do each action on the site once (click the button, send the form), then call `cr_check_tag` with the `fix_id`. Report each event as seen N times, or not seen with the visits in that period. Not seen with visits: a consent banner sends events only from visitors who accept, so ask the user to accept it and try again. If the user says the site broke or an event is wrong, offer `cr_rollback_tag` with that `fix_id`; on a yes, call it. Then the next group from step 5.
 
 ## 8. Finish
 
-One short table per event: live and seen; published, not seen yet; created, waiting for Publish; GA4 setting waiting for Apply (`apply_url`); for the developer (`fix_url`); declined by the user. Then the container problems from step 2, each with what to change. If tags changed the tracking, offer a new plan build (`cr_build_tracking_plan`, on the user's word) so the plan shows them as tracked.
+One short table per event: live and seen; published, not seen yet; created, waiting for Publish; GA4 setting waiting for Apply (its link); for the developer (the fix link); declined by the user. Then the container problems from step 2, each with what to change. If tags changed the tracking, offer a new plan build (`cr_build_tracking_plan`, on the user's word) so the plan shows them as tracked.
 
 Keep every reply short: what the tools returned, the links, one question.
