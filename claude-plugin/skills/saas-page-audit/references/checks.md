@@ -29,7 +29,7 @@ Make one table of every factual claim and every place it appears: hero, cards, c
 - counts and years (customers, years in business);
 - statements about what the company is or does in-house.
 
-Any claim with two values is a problem. A qualifier is not a second value ("Min. 100" and "100 per design" say one thing). Price, plan name, support promise, contract and trial terms each get their own row: "Cards: $49 / $99. Comparison table: $45 / $89." Smaller mismatches (badge wording, typos, phone numbers, a wrong cell in a comparison table, backup or spec details) go into fix 1's list, not into rows.
+Any claim with two values is a problem. A qualifier is not a second value ("Min. 100" and "100 per design" say one thing). Price, plan name, support promise, contract and trial terms each get their own row: "Cards: 49 / 99 USD. Comparison table: 45 / 89 USD." Smaller mismatches (badge wording, typos, phone numbers, a wrong cell in a comparison table, backup or spec details) go into fix 1's list, not into rows.
 
 Terms of service and legal pages: read them only to confirm or contradict the page's claims on price, renewal and cancellation. They never become a row or a fix on their own; a difference goes to the footer as "to confirm".
 
@@ -42,7 +42,7 @@ Follow every main call to action. For each target (checkout, signup, trial form,
 - when billing starts and when the trial ends;
 - the plan and term the step preselects against the one clicked.
 
-A cost first seen at the next step, or one that contradicts a page claim, is a top row with the arithmetic: "$49 on the card, $58 at checkout with a setup line". If the target is behind a login or cannot be fetched, say so and do not guess its content. Before saying a step drops or keeps the visitor's choice, read the URL and the form's redirect or next parameter: a choice carried but not shown is "not shown", never "dropped".
+A cost first seen at the next step, or one that contradicts a page claim, is a top row with the arithmetic: "49 USD on the card, 58 USD at checkout with a setup line". If the target is behind a login or cannot be fetched, say so and do not guess its content. Before saying a step drops or keeps the visitor's choice, read the URL and the form's redirect or next parameter: a choice carried but not shown is "not shown", never "dropped".
 
 When the next step is a form (signup, trial, quote, booking): list the required fields, what the button that led here promised against what the form asks, anything that must happen before the visitor can use the product (email or phone code, approval, a call), and where the submit button sits on a phone and a laptop screen. Form event totals alone cannot show a drop between people; use joined visit or user counts for a quantitative form finding.
 
@@ -52,7 +52,7 @@ Compare every clock the offer starts (trial days, money-back days, intro months)
 
 ## 5. Units and extras
 
-This check is for plan cards with units (seats, credits, limits, terms), not for price tables of physical goods. Each line on a plan card must be readable without a sales call. Flag units with no definition ("seats", "credits", "events", "users", "projects"), paid extras or overage prices that exist somewhere but not on the card, and spec lines with no explanation, link or tooltip. The fix states what one unit is (per person, per login, per month) and the price of the next one, and gives each flagged line one sentence of explanation taken from the page's own specs and FAQ. Evidence: the line as written and where its price or definition appears ("nowhere before checkout"). Never write an extra or overage price, even as `$X`, unless the page or the next step shows that the extra is sold. With heatmap clicks, add the click count on those lines.
+This check is for plan cards with units (seats, credits, limits, terms), not for price tables of physical goods. Each line on a plan card must be readable without a sales call. Flag units with no definition ("seats", "credits", "events", "users", "projects"), paid extras or overage prices that exist somewhere but not on the card, and spec lines with no explanation, link or tooltip. The fix states what one unit is (per person, per login, per month) and the price of the next one, and gives each flagged line one sentence of explanation taken from the page's own specs and FAQ. Evidence: the line as written and where its price or definition appears ("nowhere before checkout"). Never write an extra or overage price, even as a placeholder, unless the page or the next step shows that the extra is sold. With heatmap clicks, add the click count on those lines.
 
 ## 6. Decision block mechanics
 

@@ -12,7 +12,7 @@ Read `references/checks.md`, `references/data.md` and `references/writing.md` be
 ## 0. What you need
 
 - The page URL. If the user gave none, ask for it and stop.
-- ConvRadar connected to the same site. Unless the user forbids quota use, call `cr_get_account_info` once; it consumes a daily MCP call. If `website_url` is another domain, say the page has no GA4 data in ConvRadar, run steps 2 to 6, and write section 01 from the user's numbers only. If the user forbids quota use, make zero ConvRadar calls, including account info, data description and page capture. Use previously supplied data with its dates and provenance; otherwise write a page-only audit without GA4 numbers.
+- ConvRadar connected to the same site. Unless the user forbids quota use, call `cr_get_account_info` once; it consumes a daily MCP call. If the site in that answer is another domain, say the page has no GA4 data in ConvRadar, run steps 2 to 6, and write section 01 from the user's numbers only. If the user forbids quota use, make zero ConvRadar calls, including account info, data description and page capture. Use previously supplied data with its dates and provenance; otherwise write a page-only audit without GA4 numbers.
 - Optional, never wait for them: heatmap numbers (scroll reach by page depth, clicks on the decision block), next-step counts if the checkout or signup is not in GA4, past tests on this page. Use them when the user gave them. If they cover another period than ConvRadar, section 01 uses the user's numbers and the ConvRadar window goes to the footer.
 
 ## 1. Page numbers (ConvRadar)
@@ -46,7 +46,7 @@ At most 9 rows, one problem per row, about the place step 1b chose, in this orde
 - Every unit or spec line flagged by check 5 gets its one-sentence explanation in the "Text for each line" table.
 - Name existing blocks by their on-page title. Moving an existing block beats writing a new one; say which block stays.
 - Before writing section 04, match each top-3 buyer question and the hero's promise to the block whose heading answers it (check 1). A buried one is fixed by moving that block up after the hero plus a contents bar. This never moves the decision block, so a test on the position of the plans does not block it. An unreachable human path is fixed by a link inside the decision block.
-- New copy comes from the page's own text, specs and FAQ. Unknown values are written `$X` or `to confirm` and listed once in the footer.
+- New copy comes from the page's own text, specs and FAQ. Unknown values are written `to confirm` and listed once in the footer.
 - The last fix is measurement when the decision block or next step is not tracked (`references/checks.md`, Measurement).
 - Traffic, ads, SEO, testimonials and certificates the client would have to produce are out of scope.
 
@@ -58,6 +58,6 @@ When joined counts support the arithmetic, show per-quarter next-step and conver
 
 ## 7. Build and deliver
 
-Fill the HTML template in `assets/report-template.md`: title `<Page name> Page Audit`, kicker `Conversion audit · <host/path>`, H1 of at most 10 words naming where visitors stop or the biggest problem's place, no number; dek with the fixes' result. Sections: 01 Numbers (funnel numbers about the audited place only: visits, reach of the decision block, next step, conversions; site-wide numbers go in the line under the cards; a number you do not have is left out, not replaced), 02 Problems, 03 Buyers and competitors, 04 `<N>` fixes with mockups, 05 Expected result, footer with sources, dates and every `$X`. Run the final pass in `references/writing.md`. Save as `<host without www>-<page slug, "home" for />-audit.html` and give the file.
+Fill the HTML template in `assets/report-template.md`: title `<Page name> Page Audit`, kicker `Conversion audit · <host/path>`, H1 of at most 10 words naming where visitors stop or the biggest problem's place, no number; dek with the fixes' result. Sections: 01 Numbers (funnel numbers about the audited place only: visits, reach of the decision block, next step, conversions; site-wide numbers go in the line under the cards; a number you do not have is left out, not replaced), 02 Problems, 03 Buyers and competitors, 04 `<N>` fixes with mockups, 05 Expected result, footer with sources, dates and every `to confirm` value. Run the final pass in `references/writing.md`. Save as `<host without www>-<page slug, "home" for />-audit.html` and give the file.
 
 Chat reply: three sentences at most. Where visitors stop, the first fix, the expected result. Then the file.

@@ -41,4 +41,4 @@ There is no call count to stay under: do not stop early or skip a check to save 
 
 ## Footer line
 
-"GA4 via ConvRadar, <date_from> to <date_to>. <excluded rows, if any>. Page and next step read <date>; positions are share of page text (or heatmap height). Buyer research: <N> public discussions, <years>, counts are discussions, not market share. Competitor pages read <date>. $X: <list>."
+"GA4 via ConvRadar, <date_from> to <date_to>. <excluded rows, if any>. Page and next step read <date>; positions are share of page text (or heatmap height). Buyer research: <N> public discussions, <years>, counts are discussions, not market share. Competitor pages read <date>. To confirm: <list>."
